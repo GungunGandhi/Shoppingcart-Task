@@ -38,9 +38,9 @@ This is a MERN (MongoDB, Express.js, React, Node.js) eCommerce shopping cart pro
   - jsonwebtoken - For generating and verifying JSON Web Tokens for user authentication.
 
 ## Postman url
-http://localhost:4000/api/user/register
-http://localhost:4000/api/user/login
-http://localhost:4000/api/user/logout
-http://localhost:4000/api/user/get-user-cart
+-http://localhost:4000/api/user/register
+-http://localhost:4000/api/user/login
+-http://localhost:4000/api/user/logout
+-http://localhost:4000/api/user/get-user-cart
 
 
